@@ -66,7 +66,12 @@
       "Java",
       "Linux",
       "Jira y Remedy",
-      "Atención al cliente"
+      "Atención al cliente",
+      "Okta",
+      "Microsoft Intune",
+      "MFA y gestión de identidades",
+      "Microsoft Office",
+      "Licencias de Adobe"
     ],
     "languages": [
       {
@@ -129,6 +134,31 @@
     }
   ],
   "experience": [
+    {
+      "id": "tecnico-soporte-n1-chep",
+      "role": "Técnico Soporte N1",
+      "company": "Universidad Francisco de Vitoria",
+      "client": "",
+      "location": "Pozuelo de Alarcón",
+      "start": "2026-11",
+      "end": "",
+      "highlights": [
+        "Gestión de credenciales de usuario y de la autenticación multifactor (MFA) con Okta.",
+        "Gestión y configuración de dispositivos con Microsoft Intune.",
+        "Soporte del paquete Microsoft Office: instalación, configuración y resolución de incidencias.",
+        "Gestión de licencias de Adobe.",
+        "Atención a usuarios y resolución de incidencias de primer nivel."
+      ],
+      "tags": [
+        "Okta",
+        "Microsoft Intune",
+        "MFA",
+        "Microsoft Office",
+        "Adobe",
+        "Soporte N1",
+        "Atención al usuario"
+      ]
+    },
     {
       "id": "tsystems-implantacion",
       "role": "Técnico de Implantación de Software",
@@ -368,7 +398,12 @@
         "Java",
         "Linux",
         "Jira and Remedy",
-        "Customer service"
+        "Customer service",
+        "Okta",
+        "Microsoft Intune",
+        "MFA and identity management",
+        "Microsoft Office",
+        "Adobe licensing"
       ],
       "languages": [
         {
@@ -434,6 +469,26 @@
         "location": "Remote",
         "highlights": [
           "Developed a bus tracking system with the OutSystems low-code platform."
+        ]
+      },
+      "tecnico-soporte-n1-chep": {
+        "role": "IT Support Technician (Tier 1)",
+        "location": "Pozuelo de Alarcón (on-site)",
+        "highlights": [
+          "Managed user credentials and multi-factor authentication (MFA) with Okta.",
+          "Managed and configured devices with Microsoft Intune.",
+          "Supported Microsoft Office: installation, setup and troubleshooting.",
+          "Managed Adobe licences.",
+          "Helped users and resolved first-line incidents."
+        ],
+        "tags": [
+          "Okta",
+          "Microsoft Intune",
+          "MFA",
+          "Microsoft Office",
+          "Adobe",
+          "Tier 1 support",
+          "User support"
         ]
       }
     },
